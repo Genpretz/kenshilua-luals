@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/LLS-Addons/main/schemas/addon_config.schema.json",
+  "name": "KenshiLua",
+  "words": [
+    "getGameWorld%s*%(",
+    "getPlayerInterface%s*%(",
+    "Events%.on%s*%(%s*[\"'][%w_]+::"
+  ],
+  "settings": {
+    "Lua.runtime.version": "LuaJIT"
+  }
+}
